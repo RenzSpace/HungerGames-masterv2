@@ -1,0 +1,10 @@
+/dependency-reduced-pom.xml
+/target/
+/.idea/
+/.vscode/
+/JavaDocs/
+/HungerGames.iml
+*.iml
+/out/
+*.class
+.DS_Store
